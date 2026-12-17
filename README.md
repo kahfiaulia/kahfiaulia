@@ -48,10 +48,6 @@
 </p>
 
 <p align="center">
-  <img src="https://duolingo-stats-card.vercel.app/api?username=kahfiaulia" alt="Duolingo Stats" />
-</p>
-
-<p align="center">
   <a href="https://skillicons.dev">
     <img src="https://skillicons.dev/icons?i=debian,django,flask,git,laravel,mysql,opencv,ps,py,tensorflow,vscode" />
   </a>
